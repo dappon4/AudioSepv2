@@ -1,0 +1,8 @@
+[
+    {
+        "path": "../process_/esc-50-process",
+        "metadata_file": "../esc-50-process/esc50_meta.json",
+        "audio_folder": "../esc-50-process/sample_out",
+        "source_audio_folder": "../datasets/esc-50/audio"
+    }
+]

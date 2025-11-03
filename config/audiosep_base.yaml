@@ -2,8 +2,7 @@
 task_name: AudioSep
 
 data:
-    datafiles:
-        - 'datafiles/template.json'
+    datafile: 'datafiles/new_data.json'
 
     sampling_rate: 32000
     segment_seconds: 5

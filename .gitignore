@@ -1,0 +1,105 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-wheel-metadata/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+.env/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Type check / build caches
+.mypy_cache/
+cython_debug/
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Machine learning / audio project artifacts
+# (model checkpoints, training runs, large binaries)
+*.pt
+*.pth
+*.ckpt
+*.h5
+checkpoints/
+weights/
+models/
+runs/
+logs/
+
+# Large data and exported audio
+data/
+datasets/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.npy
+*.npz
+
+# Secrets and config
+.env
+.env.local
+.env.*.local
+.secrets
+credentials
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db

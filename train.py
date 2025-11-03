@@ -116,11 +116,11 @@ def get_data_module(
     segment_seconds = configs['data']['segment_seconds']
     
     # audio-text datasets
-    datafiles = configs['data']['datafiles']
+    datafiles = configs['data']['datafile']
     
     # dataset
     dataset = AudioTextDataset(
-        datafiles=datafiles, 
+        data_dir=datafiles, 
         sampling_rate=sampling_rate, 
         max_clip_len=segment_seconds,
     )
@@ -170,7 +170,7 @@ def train(args) -> NoReturn:
     
     # Configuration of the trainer
     num_nodes = configs['train']['num_nodes']
-    batch_size = configs['train']['batch_size_per_device'] 
+    batch_size = configs['train']['batch_size_per_device'] #12
     sync_batchnorm = configs['train']['sync_batchnorm'] 
     num_workers = configs['train']['num_workers']
     loss_type = configs['train']['loss_type']
@@ -256,7 +256,8 @@ def train(args) -> NoReturn:
         devices='auto',
         strategy='ddp_find_unused_parameters_true',
         num_nodes=num_nodes,
-        precision="32-true",
+        # precision="32-true",
+        precision="16-mixed",
         logger=None,
         callbacks=callbacks,
         fast_dev_run=False,

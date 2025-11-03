@@ -113,6 +113,8 @@ def collate_fn(list_data_dict):
                 at_data_dict[key] = torch.stack(at_data_dict[key])
             elif key == 'text':
                 at_data_dict[key] = [text for text in at_data_dict[key]]
+            elif key == 'gt_waveform':
+                at_data_dict[key] = torch.stack(at_data_dict[key])
 
     
     data_dict = {
